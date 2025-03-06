@@ -15,5 +15,6 @@ Here is my text.
 ## Heading 2
 
 ### Heading 3
+![shoulder tap](https://github.com/user-attachments/assets/430ea808-e048-46bb-ac47-f7eac1f40514)
 
 Welcome to the Technical-Writing wiki!
