@@ -31,7 +31,7 @@ Welcome to the Technical-Writing wiki!
 
 <div align="left">
  <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
-  <img src="https://img.youtube.com/vi/dQw4w9WgXcQ" style="width:100%">
+  <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/0.jpg" style="width:100%">
  </a>
 
 
