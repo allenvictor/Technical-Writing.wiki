@@ -17,4 +17,6 @@ Here is my text.
 ### Heading 3
 ![shoulder tap](https://github.com/user-attachments/assets/430ea808-e048-46bb-ac47-f7eac1f40514)
 
+[Email me](mailto:testemail@googletest.com)
+
 Welcome to the Technical-Writing wiki!
