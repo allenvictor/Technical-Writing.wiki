@@ -1,6 +1,6 @@
 #Table of Contents
 1. [My Topic Title](#Heading-1)
-2. [My Topic subtitle](#my-topic-subtitle)
+2. [My Topic subtitle](#this-is-a-long-title-to-for-a-place-to-link-to)
 
 
 # Heading 1
@@ -19,7 +19,7 @@ Here is my text.
 
 ## Heading 2
 
-### Heading 3
+### This is a long title to for a place to link to!
 ![shoulder tap](https://github.com/user-attachments/assets/430ea808-e048-46bb-ac47-f7eac1f40514)
 
 [Email me](mailto:testemail@googletest.com)
